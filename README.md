@@ -6,7 +6,7 @@ El objetivo es proporcionar una guía organizada e intuitiva que permita a los c
 
 ## 🌐 Sitio web
 
-[Visitar Siesa Hub – Portal de Entrenamiento](https://issergiocarvajal.github.io/SiesaHubEntrenamiento/)
+[Visitar Siesa Hub – Portal de Entrenamiento](https://capacitacionessiesa.github.io/SiesaHub/)
 
 ## 🎯 Objetivos
 
