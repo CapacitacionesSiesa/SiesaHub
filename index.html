@@ -2143,6 +2143,33 @@ Portal Entrenamiento Siesa Hub <br>
   document.addEventListener("keydown", function(e) {
     if (e.key === "Escape") cerrarModal();
   });
+
+
+// ===== Preguntas frecuentes: mostrar solo las primeras =====
+const FAQ_VISIBLES = 5; // cuántas preguntas se ven por categoría
+const faqSeccion = document.getElementById("preguntas-frecuentes");
+const faqBoton = document.getElementById("faq-toggle");
+
+faqSeccion.querySelectorAll(".faq-category").forEach(categoria => {
+  categoria.querySelectorAll(".faq-item").forEach((item, i) => {
+    if (i >= FAQ_VISIBLES) item.classList.add("faq-oculta");
+  });
+});
+
+faqBoton.addEventListener("click", function () {
+  const expandido = faqSeccion.classList.toggle("faq-expandido");
+  faqBoton.textContent = expandido ? "Ver menos preguntas" : "Ver más preguntas";
+  faqBoton.setAttribute("aria-expanded", expandido);
+
+  if (!expandido) {
+    faqSeccion.scrollIntoView({ behavior: "smooth" });
+  }
+});
+    
+    
+    
+
+    
 </script>
 
 
