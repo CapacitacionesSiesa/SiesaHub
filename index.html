@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Entrenamiento Siesa Hub</title>
+  
+<link rel="icon" type="image/png" href="Imagenes/icono-siesa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<style>
+  /* ===================================
+   PASO 4 - CENTRO DE PREPARACION
+=================================== */
+
+/* ===================================
+   ENCABEZADO SIESA HUB
+=================================== */
+
+  
+.paso4-botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.paso4-recurso {
+    display: flex;
+    flex-direction: column;
+}
+
+.paso4-boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    text-align: center;
+    margin: 0;
+}
+
+/*
+.hero {
+    position: relative;
+    overflow: hidden;
+  ===================================
+background: linear-gradient(120deg, #073B70 0%, #07569A 55%, #087CC1 100%);
+===================================     
+   background: linear-gradient(120deg,#00539B 0%,#0085CA 60%,#00A3E0 100%);
+    color: white;
+   padding: 30px 0 35px;
+    min-height: auto;
+}*/
+
+  .hero {
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        120deg,
+        #0072BC 0%,
+        #0085CA 45%,
+        #00A3E0 75%,
+        #29B6E6 100%
+    );
+
+    color: white;
+    padding: 30px 0 35px;
+    min-height: auto;
+}
+
+
+  
+
+.hero .container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: auto;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+}
+
+.hero-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.hero-brand img {
+    max-width: 130px;
+    max-height: 50px;
+    object-fit: contain;
+}
+
+.hero-label {
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(28px, 3.5vw, 40px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 8px 0 12px;
+}
+
+.hero p {
+    color: #E3F1FC;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 650px;
+    margin: 0 auto 15px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 11px 20px;
+    background: white;
+    color: #07569A;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+.hero-button:hover {
+    background: #E7F3FC;
+    transform: translateY(-3px);
+}
+
+.hero-button span {
+    font-size: 20px;
+}
+
+/* Elementos gráficos decorativos */
+
+.hero-decoration {
+    position: absolute;
+    right: -30px;
+    top: 0;
+    width: 430px;
+    height: 100%;
+    pointer-events: none;
+}
+
+.hero-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.15);
+}
+
+.hero-circle-one {
+    width: 350px;
+    height: 350px;
+    right: 0;
+    top: -20px;
+}
+
+.hero-circle-two {
+    width: 250px;
+    height: 250px;
+    right: 50px;
+    top: 30px;
+}
+
+.hero-orbit {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    right: 115px;
+    top: 95px;
+    border: 2px solid rgba(255,255,255,.25);
+    border-radius: 30px;
+    transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero .container {
+        min-height: auto;
+    }
+
+    .hero-decoration {
+        opacity: .35;
+        right: -230px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-brand {
+        margin-bottom: 28px;
+    }
+}
+
+/* PREGUNTAS FRECUENTES */
+#preguntas-frecuentes {
+    padding: 40px 20px;
+}
+
+#preguntas-frecuentes .section-header {
+    margin-bottom: 30px;
+}
+
+.faq-category {
+    margin-bottom: 30px;
+}
+
+.faq-category h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #263b5a;
+}
+
+.faq-item {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 15px 18px;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #263b5a;
+    line-height: 1.5;
+}
+
+.faq-item summary:hover {
+    color: #007bff;
+}
+
+.faq-item p {
+    margin: 12px 0 0;
+    color: #555;
+    line-height: 1.7;
+}
+
+.faq-item a {
+    color: #007bff;
+    font-weight: 600;
+}
+
+  
+.paso4-intro{
+    background:linear-gradient(135deg,#eaf4ff,#f8fbff);
+    border:1px solid #cfe3f7;
+    border-radius:14px;
+    padding:22px;
+    margin-bottom:25px;
+}
+
+.paso4-intro h4{
+    color:var(--siesa-blue-dark);
+    font-size:1.3rem;
+    margin-bottom:10px;
+}
+
+.paso4-intro p{
+    margin-bottom:12px;
+}
+
+.paso4-bloque{
+    margin-bottom:30px;
+}
+
+.paso4-subtitulo{
+    color:var(--siesa-blue-dark);
+    font-size:1.35rem;
+    margin-bottom:15px;
+}
+
+.paso4-accesos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.paso4-acceso{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:20px;
+    transition:.3s;
+}
+
+.paso4-acceso:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.paso4-acceso h4{
+    color:var(--siesa-blue-dark);
+    margin-bottom:10px;
+}
+
+.paso4-acceso p{
+    font-size:.95rem;
+    margin-bottom:15px;
+}
+
+.paso4-etiqueta{
+    display:inline-block;
+    background:#eaf4ff;
+    color:var(--siesa-blue);
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:.8rem;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.paso4-recursos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.paso4-recurso{
+    background:white;
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    transition:.3s;
+}
+
+.paso4-recurso:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.paso4-recurso-icono{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.paso4-recurso h4{
+    color:var(--siesa-blue-dark);
+    margin-bottom:10px;
+}
+
+.paso4-recurso p{
+    font-size:.9rem;
+    margin-bottom:15px;
+    flex-grow:1;
+}
+
+.paso4-boton{
+    display:block;
+    text-align:center;
+    background:var(--siesa-blue);
+    color:white;
+    padding:11px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.paso4-boton:hover{
+    background:var(--siesa-blue-dark);
+}
+
+.paso4-checklist{
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+    border-radius:12px;
+    padding:20px;
+}
+
+.paso4-checklist ul{
+    list-style:none;
+    margin-top:15px;
+}
+
+.paso4-checklist li{
+    margin-bottom:12px;
+    padding-left:5px;
+}
+
+.paso4-checklist li::before{
+    content:"✓";
+    color:var(--siesa-green);
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.paso4-nota{
+    background:#fff7ed;
+    border-left:5px solid #f59e0b;
+    padding:15px;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+@media(max-width:600px){
+    .paso4-recursos,
+    .paso4-accesos{
+        grid-template-columns:1fr;
+    }
+}
+
+  .contenedor-imagen-paso {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0; /* Borde sólido muy sutil en vez de punteado */
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); /* Sombra suave tipo tarjeta */
+  max-width: 260px; /* Ancho ideal para la columna izquierda */
+  width: 100%;
+  margin: 0 auto 12px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.imagen-expandible {
+  width: 180px;
+  height: 180px;
+  object-fit: cover; /* Llena todo el cuadrado de 180x180 sin deformar */
+  object-position: center; /* Centra la ventana de inicio de sesión */
+  border-radius: 16px;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  cursor: zoom-in;
+  display: block;
+  margin: 0 auto 12px auto;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.imagen-expandible:hover {
+  transform: scale(1.02);
+}
+/* 1. Imagen ajustada dentro de la tarjeta */
+
+/* 2. Fondo oscuro cuando se expande (Lightbox) */
+.modal-visor {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 9999; /* Siempre por encima de todo */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 23, 42, 0.85); /* Fondo oscuro semi-transparente */
+  backdrop-filter: blur(4px); /* Difumina el fondo elegantemente */
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  cursor: zoom-out;
+}
+
+/* 3. Imagen en tamaño grande */
+.modal-contenido {
+  max-width: 90%;
+  max-height: 90vh;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  animation: zoomEntrada 0.25s ease;
+}
+
+/* Botón X para cerrar */
+.cerrar-modal {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@keyframes zoomEntrada {
+  from { transform: scale(0.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+
+:root{
+    --siesa-blue:#00539B;
+    --siesa-blue-dark:#003B6F;
+    --siesa-light:#00A3E0;
+    --siesa-green:#48A23F;
+    --bg:#f4f6f9;
+    --card:#ffffff;
+    --text:#333333;
+    --border:#d9d9d9;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+}
+
+.hero{
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--siesa-blue-dark),
+        var(--siesa-blue)
+    );
+
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.logo-placeholder{
+    width:250px;
+    height:80px;
+    margin:auto auto 30px auto;
+    background:#ffffff20;
+    border:2px dashed rgba(255,255,255,.5);
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:.9rem;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:900px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.intro{
+    background:white;
+    padding:40px;
+    margin-top:-30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.section{
+    padding:50px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.2rem;
+    color:var(--siesa-blue-dark);
+    margin-bottom:40px;
+}
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.step-card{
+
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    display:grid;
+    grid-template-columns:300px 1fr;
+}
+
+.step-image{
+
+    background:#edf3f9;
+    border-right:1px solid var(--border);
+
+    min-height:280px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+
+    text-align:center;
+    padding:20px;
+}
+
+.step-image-box{
+    width:190px;
+    height:190px;
+
+    border-radius:20px;
+
+    border:2px dashed #9caaba;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.step-image p{
+    margin-top:15px;
+    font-size:.9rem;
+    color:#666;
+}
+
+.step-content{
+    padding:35px;
+}
+
+.step-number{
+    color:var(--siesa-blue);
+    font-weight:700;
+    margin-bottom:15px;
+    font-size:.95rem;
+}
+
+.step-title{
+    font-size:2rem;
+    color:var(--siesa-blue-dark);
+    margin-bottom:25px;
+}
+
+.responsable{
+
+    background:#eaf4ff;
+
+    border-left:5px solid var(--siesa-blue);
+
+    border-radius:8px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+}
+
+.activity{
+
+    background:#fafafa;
+
+    border-radius:8px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+}
+
+.activity ul,
+.activity ol{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+.result{
+
+    background:#eef8ef;
+
+    border-left:5px solid var(--siesa-green);
+
+    border-radius:8px;
+
+    padding:20px;
+}
+
+.final-banner{
+
+    background:var(--siesa-blue);
+
+    color:white;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:40px;
+    align-items:center;
+}
+
+.final-banner h2{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.resources{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:15px;
+}
+
+.resource{
+
+    background:white;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    padding:20px;
+
+    color:var(--siesa-blue-dark);
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.resource:hover{
+    transform:translateY(-4px);
+}
+
+.resource-icon{
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.help{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.help h2{
+
+    font-size:3rem;
+    font-style:italic;
+    margin-bottom:20px;
+}
+
+.help-image{
+
+    width:100%;
+    height:350px;
+
+    border-radius:15px;
+
+    background:#edf3f9;
+
+    border:2px dashed #b6c5d3;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.footer{
+
+    margin-top:60px;
+
+    background:#002B50;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+@media(max-width:992px){
+
+    .step-card{
+        grid-template-columns:1fr;
+    }
+
+    .help{
+        grid-template-columns:1fr;
+    }
+
+    .final-banner{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+
+<header class="hero">
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-brand">
+                <img src="Imagenes/logo.webp" alt="Siesa Hub">
+                <span>HUB</span>
+            </div>
+
+            <div class="hero-label">
+                CENTRO DE ENTRENAMIENTO
+            </div>
+
+           <h1 style="text-align: center;">
+    Conectamos tu empresa<br>
+    con el ecosistema digital
+</h1>
+
+           <p style="text-align: center;">
+    Bienvenido al centro de entrenamiento de Siesa Hub.
+    Aquí encontrarás la guía para configurar, integrar y
+    poner en marcha tu plataforma, con el acompañamiento
+    necesario en cada etapa del proceso.
+</p>
+            <a href="#paso-1" class="hero-button">
+                Conocer el proceso
+                <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="hero-circle hero-circle-one"></div>
+            <div class="hero-circle hero-circle-two"></div>
+            <div class="hero-orbit"></div>
+        </div>
+
+    </div>
+</header>
+
+
+<section class="container section">
+
+<div class="intro">
+
+ <h2>Bienvenido</h2>
+
+  <p>
+    Este portal ha sido diseñado para acompañar a los clientes durante el proceso de implementación de Siesa Hub.
+    Aquí encontrará las actividades, responsabilidades, documentación y recursos necesarios para lograr una puesta en marcha exitosa.
+  </p>
+
+  <article>
+    <h3>¿Qué es Siesa Hub?</h3>
+    <p>
+      Siesa Hub es la plataforma unificada de APIs que actúa como capa de gobierno entre el ERP y todo el ecosistema digital de las empresas — reemplazando integraciones punto a punto por una arquitectura central, gobernada y escalable.
+    </p>
+  </article>
+
+  <article>
+    <h3>¿Qué puedes hacer con Siesa Hub?</h3>
+    <p>
+      Con Siesa Hub centralizas y controlas la comunicación entre tu ERP y cualquier aplicación externa desde un único entorno:
+    </p>
+    <ul>
+      <li><strong>Conectar tu ecosistema digital:</strong> Integra el ERP con plataformas de e-commerce, marketplaces, pasarelas de pago, operadores logísticos, POS y herramientas de analítica (BI).</li>
+      <li><strong>Gestionar y reutilizar APIs:</strong> Administra, documenta y audita más de 400 APIs de negocio desde un solo panel de control con trazabilidad completa.</li>
+      <li><strong>Automatizar flujos en tiempo real:</strong> Sincroniza pedidos, inventarios, clientes y facturación de forma automática para reducir errores operativos.</li>
+      <li><strong>Proteger y escalar tus integraciones:</strong> Controla el tráfico de consultas y resguarda la información bajo estándares y capas de seguridad empresarial.</li>
+    </ul>
+  </article>
+
+</div>
+
+</section>
+
+<section class="container section">
+
+
+  <!-- Pon este bloque una sola vez antes de cerrar la etiqueta </body> -->
+<div id="modal-visor" class="modal-visor" onclick="cerrarModal()">
+  <span class="cerrar-modal">&times;</span>
+  <img class="modal-contenido" id="imagen-ampliada" alt="Vista ampliada">
+</div>
+
+<h2 class="section-title">Proceso de Implementación</h2>
+
+<div class="timeline">
+
+<!-- PASO 1 -->
+
+<div class="step-card" id="paso-1">
+
+
+  <div class="step-image">
+<div class="step-image-box">
+   <div class="columna-izquierda">
+  <img src="Imagenes/Correo.png" alt="Credencial ERP" class="imagen-expandible">
+</div>
+</div>
+ <p>Correo de inicio</p>
+</div>
+
+
+<div class="step-content">
+
+<div class="step-number">PASO 1 →</div>
+
+<h3 class="step-title">Correo de Inicio de Actividades</h3>
+
+<div class="responsable">
+<strong>Responsable:</strong> Siesa
+</div>
+
+<div class="activity">
+<strong>Actividad:</strong>
+El cliente recibirá un correo de bienvenida con la información necesaria para iniciar el proceso de implementación de Siesa Hub. Este mensaje incluirá los accesos iniciales, documentación de apoyo, actividades del proyecto, responsables y requisitos necesarios para la puesta en marcha de la solución.
+</div>
+
+<div class="result">
+<strong>Resultado esperado:</strong>
+El cliente conoce el alcance del proceso de implementación, identifica las actividades en las que debe participar y responde dentro de los tiempos establecidos para evitar retrasos en la configuración y puesta en marcha de Siesa Hub.
+</div>
+
+</div>
+</div>
+
+<!-- PASO 2 -->
+
+<div class="step-card">
+
+<div class="step-image">
+<div class="step-image-box">
+   <div class="columna-izquierda">
+  <img src="Imagenes/CredencialesERP.png" alt="Credencial ERP" class="imagen-expandible">
+</div>
+</div>
+<p>Credenciales ERP</p>
+</div>
+
+<div class="step-content">
+
+<div class="step-number" id="paso-2">PASO 2 →</div>
+
+<h3 class="step-title">Entrega de Credenciales del ERP</h3>
+
+<div class="responsable">
+<strong>Responsable:</strong> Cliente
+</div>
+
+<div class="activity">
+
+<strong>Actividad:</strong>
+
+    El cliente debe crear, validar y suministrar a Siesa los accesos necesarios para conectar el ERP con Siesa Hub:
+
+
+<ol>
+<li>Usuario dedicado del ERP: Crear un perfil exclusivo para la integración con una nomenclatura fácilmente identificable (ej. Integracion_SiesaHub) para garantizar la trazabilidad de las transacciones.</li>
+<li>Permisos estrictos (Principio de mínimo privilegio): Habilitar únicamente los módulos y procesos que serán objeto de integración (por ejemplo, si la integración es solo financiera, restringir el acceso a otros módulos).</li>
+<li>Cadena de conexión (ConnectionString) a la Base de Datos: Si el cliente maneja el ERP en modalidad Local, debe entregar la cadena de conexión SQL (IP/URL del servidor, nombre de la base de datos y credenciales con permisos de solo lectura) tanto para pruebas como para producción. (Si el cliente es Siesa Cloud, esta información la gestiona directamente Siesa IT).</li>
+<li><a href="documentos/Manual_Credenciales.pdf"
+   class="paso4-boton" target="_blank" rel="noopener noreferrer"
+   download>
+    Descargar guía PDF 
+</a></li>  
+<li>Responder el correo inicial con el adjunto diligenciado para iniciar continuar con el proceso</li>
+</ol>
+
+</div>
+
+<div class="result">
+
+<strong>Resultado esperado:</strong>
+
+Siesa recibe credenciales seguras, verificadas y trazables que permitan configurar la comunicación entre el ERP y la plataforma sin comprometer la seguridad de la información.
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PASO 3 -->
+
+<div class="step-card">
+
+<div class="step-image">
+<div class="step-image-box">
+  <div class="columna-izquierda">
+  <img src="Imagenes/Parametrizacion.png" alt="Credencial ERP" class="imagen-expandible">
+</div>
+</div>
+<p>Configuración</p>
+</div>
+
+<div class="step-content">
+
+<div class="step-number" id="paso-3">PASO 3 →</div>
+
+<h3 class="step-title">Configurar Siesa Hub</h3>
+
+<div class="responsable">
+<strong>Responsable:</strong> Siesa
+</div>
+
+<div class="activity">
+
+<strong>Actividad:</strong>
+Con los insumos entregados por el cliente, el equipo técnico de Siesa realiza la parametrización base de la plataforma en ambos ambientes:
+<ul>
+<li>Configuración del ecosistema, parámetros de integración y conexión hacia el ERP y su base de datos.</li>
+<li>Creación de las compañías, perfiles y usuarios administradores iniciales.</li>
+<li>Ejecución de pruebas técnicas de comunicación para validar que los servicios respondan correctamente. </li>
+
+</ul>
+
+</div>
+
+<div class="result">
+
+<strong>Resultado esperado:</strong>
+
+La plataforma queda configurada, conectada al ERP y lista para que el cliente ingrese tanto al ambiente QA como al ambiente CORE.
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PASO 4 -->
+
+
+<!-- PASO 4 -->
+
+<div class="step-card">
+
+    <div class="step-image">
+        <div class="step-image-box">
+            <div class="columna-izquierda">
+                <img src="Imagenes/login.png"
+                     alt="Acceso a Siesa Hub"
+                     class="imagen-expandible">
+            </div>
+        </div>
+        <p>Preparación y documentación</p>
+    </div>
+
+    <div class="step-content">
+
+        <div class="step-number" id="paso-4">PASO 4 →</div>
+
+        <h3 class="step-title">
+            Acceder a Siesa Hub y Prepararse
+        </h3>
+
+        <div class="responsable">
+            <strong>Responsable:</strong> Cliente
+        </div>
+
+        <div class="activity">
+
+            <!-- INTRODUCCIÓN -->
+
+            <div class="paso4-intro">
+                <h4>¡Prepárese para su sesión técnica!</h4>
+
+                <p>
+                    Antes de la sesión de capacitación con el equipo
+                    de Siesa, es importante que explore la plataforma,
+                    valide sus accesos y consulte la documentación
+                    disponible.
+                </p>
+
+                <p>
+                    Esto permitirá aprovechar al máximo el
+                    acompañamiento técnico y resolver inquietudes
+                    específicas de su proceso de integración.
+                </p>
+            </div>
+
+
+            <!-- 1. ACCESOS -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    1. Validar accesos a la plataforma
+                </h4>
+
+                <div class="paso4-accesos">
+
+                    <div class="paso4-acceso">
+                        <span class="paso4-etiqueta">
+                            Ambiente de pruebas
+                        </span>
+
+                        <h4>QA</h4>
+
+                        <p>
+                            Ingrese al ambiente de pruebas,
+                            valide sus credenciales y explore
+                            las funcionalidades disponibles.
+                        </p>
+                    </div>
+
+                    <div class="paso4-acceso">
+                        <span class="paso4-etiqueta">
+                            Ambiente productivo
+                        </span>
+
+                        <h4>CORE</h4>
+
+                        <p>
+                            Verifique que cuenta con los accesos
+                            asignados al ambiente CORE y conozca
+                            su disponibilidad.
+                        </p>
+                    </div>
+
+                </div>
+
+                <ol>
+                    <li>
+                        Ubique el correo enviado por el consultor
+                        de Siesa Hub con los accesos a los
+                        ambientes QA y CORE.
+                    </li>
+
+                    <li>
+                        Revise el correo de Notificaciones
+                        Connekta con las credenciales iniciales.
+                    </li>
+
+                    <li>
+                        Realice el cambio de contraseña
+                        obligatorio en el primer ingreso.
+                    </li>
+
+                    <li>
+                        Verifique que puede ingresar correctamente
+                        a los ambientes habilitados.
+                    </li>
+                </ol>
+
+            </div>
+
+
+            <!-- 2. DOCUMENTACIÓN Y VIDEOS -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    2. Consulte la documentación de apoyo
+                </h4>
+
+                <p>
+                    Explore los siguientes recursos para
+                    familiarizarse con las principales
+                    funcionalidades y herramientas de Siesa Hub.
+                </p>
+
+                <div class="paso4-recursos">
+
+                    <!-- GESTIÓN DE USUARIOS -->
+
+                    <div class="paso4-recurso">
+
+                        <div class="paso4-recurso-icono">
+                            👥
+                        </div>
+
+                        <h4>Gestión de Usuarios y Permisos</h4>
+
+                        <p>
+                            Conozca cómo administrar usuarios,
+                            asignar permisos y gestionar
+                            accesos a los servicios.
+                        </p>
+
+                        <div class="paso4-botones">
+
+                            <a href="https://youtu.be/2JhEpjymPiw"
+                               class="paso4-boton"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                ▶ Creación de Usuarios
+                            </a>
+
+                            <a href="https://youtu.be/A0VBO0tbhj4"
+                               class="paso4-boton"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                ▶ Administración de Permisos
+                            </a>
+
+                            <a href="https://youtu.be/_ExFw-i4-qY"
+                               class="paso4-boton"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                ▶ Documentación APIs
+                            </a>
+
+                        </div>
+                    </div>
+
+
+                    <!-- SIESA HUB ESTÁNDAR -->
+
+                    <div class="paso4-recurso">
+
+                        <div class="paso4-recurso-icono">
+                            🔌
+                        </div>
+
+                        <h4>Siesa Hub - Estándar</h4>
+
+                        <p>
+                            Aprenda sobre el documentador,
+                            consultas, filtros y consumo
+                            de servicios API.
+                        </p>
+
+                        <div class="paso4-botones">
+
+                            <a href="https://youtu.be/TM0mybug-0E"
+                               class="paso4-boton"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                ▶ Consultas Estándar
+                            </a>
+
+                            <a href="https://youtu.be/roIAtIDXn9c"
+                               class="paso4-boton"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                ▶ Conectores Estándar
+                            </a>
+
+                        </div>
+                    </div>
+
+
+                    <!-- SIESA HUB DINÁMICO -->
+
+                    <div class="paso4-recurso">
+
+                        <div class="paso4-recurso-icono">
+                            💻
+                        </div>
+
+                        <h4>Siesa Hub - Dinámico</h4>
+
+                        <p>
+                            Aprenda sobre el documentador,
+                            consultas, filtros y consumo
+                            de servicios API.
+                        </p>
+
+                        <div class="paso4-botones">
+
+                            <a href="https://youtu.be/TvldxWQrokQ"
+                               class="paso4-boton"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                ▶ Conectores Dinámicos
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3. EXPLORACIÓN -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    3. Explore la plataforma
+                </h4>
+
+                <p>
+                    Una vez tenga acceso, familiarícese
+                    con las funcionalidades principales.
+                </p>
+
+                <ol>
+                    <li>
+                        Explore el documentador de servicios.
+                    </li>
+
+                    <li>
+                        Identifique las consultas y APIs
+                        disponibles para su proceso.
+                    </li>
+
+                    <li>
+                        Familiarícese con los filtros,
+                        parámetros y estructuras de respuesta.
+                    </li>
+
+                    <li>
+                        Revise el manejo de permisos y
+                        las configuraciones disponibles.
+                    </li>
+                </ol>
+
+            </div>
+
+
+            <!-- 4. PREPARACIÓN -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    4. Prepare sus inquietudes
+                </h4>
+
+                <div class="paso4-checklist">
+
+                    <p>
+                        Antes de asistir a la sesión técnica,
+                        asegúrese de:
+                    </p>
+
+                    <ul>
+                        <li>
+                            Tener acceso a los ambientes QA y CORE
+                            según las habilitaciones realizadas.
+                        </li>
+
+                        <li>
+                            Haber consultado las guías
+                            de documentación disponibles.
+                        </li>
+
+                        <li>
+                            Identificar las APIs, consultas
+                            o procesos que necesita utilizar.
+                        </li>
+
+                        <li>
+                            Documentar sus inquietudes
+                            funcionales y técnicas.
+                        </li>
+
+                        <li>
+                            Identificar los escenarios
+                            de integración que desea validar.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEGURIDAD -->
+
+            
+              <div class="paso4-nota">
+              
+                  <strong>Importante:</strong>
+              
+                  <p>
+                      No comparta contraseñas, tokens, llaves
+                      de acceso ni información sensible a través
+                      de canales no autorizados.
+                  </p>
+              
+                  <hr>
+              
+                  <strong>Colección de Postman:</strong>
+              
+                  <p>
+                      Descargue la colección de Postman para consultar
+                      los servicios disponibles y realizar pruebas de
+                      integración con Siesa Hub.
+                  </p>
+              
+                  <a href="Postman/Coleccion_SiesaHub.json" download>
+                      <i class="fas fa-download"></i>
+                      Descargar colección Postman
+                  </a>
+              
+              </div>
+
+
+        </div>
+
+
+        <!-- RESULTADO ESPERADO -->
+
+        <div class="result">
+
+            <strong>Resultado esperado:</strong>
+
+            <p>
+                Los usuarios del cliente cuentan con acceso
+                validado a los ambientes habilitados,
+                conocen las funcionalidades básicas de
+                Siesa Hub, han revisado la documentación
+                de apoyo y tienen identificadas sus
+                inquietudes para la sesión técnica.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FIN PASO 4 -->
+
+
+<!-- PASO 5 -->
+
+<div class="step-card">
+
+    <div class="step-image">
+        <div class="step-image-box">
+            <div class="columna-izquierda">
+                <div style="font-size: 5rem; text-align: center; padding: 35px 10px;">
+                    💻
+                </div>
+            </div>
+        </div>
+        <p>Ejercicios prácticos y acompañamiento</p>
+    </div>
+
+    <div class="step-content">
+
+        <div class="step-number" id="paso-5">PASO 5 →</div>
+
+        <h3 class="step-title">
+            Ejercicios Prácticos y Resolución de Inquietudes
+        </h3>
+
+        <div class="responsable">
+            <strong>Responsables:</strong> Siesa y Cliente
+        </div>
+
+        <div class="activity">
+
+            <!-- INTRODUCCIÓN -->
+
+            <div class="paso4-intro">
+
+                <h4>¡Es momento de poner en práctica lo aprendido!</h4>
+
+                <p>
+                    Una vez revisada la información y documentación
+                    entregada en el paso anterior, se realizará una
+                    sesión de acompañamiento práctico entre el equipo
+                    de Siesa y el cliente.
+                </p>
+
+                <p>
+                    El objetivo es desarrollar ejercicios sobre
+                    Siesa Hub, validar el funcionamiento de los
+                    servicios y resolver las inquietudes que surjan
+                    durante el proceso.
+                </p>
+
+            </div>
+
+
+            <!-- EJERCICIOS PRACTICOS -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    1. Desarrollo de ejercicios prácticos
+                </h4>
+
+                <p>
+                    El cliente realizará ejercicios guiados
+                    utilizando los ambientes y recursos
+                    habilitados.
+                </p>
+
+                <ol>
+                    <li>
+                        Ingresar a Siesa Hub y navegar por sus
+                        funcionalidades principales.
+                    </li>
+
+                    <li>
+                        Consultar los servicios y APIs disponibles
+                        en el documentador.
+                    </li>
+
+                    <li>
+                        Realizar ejercicios de consumo de servicios
+                        utilizando los parámetros requeridos.
+                    </li>
+
+                    <li>
+                        Validar las estructuras de respuesta
+                        obtenidas durante las consultas.
+                    </li>
+
+                    <li>
+                        Ejecutar pruebas de integración en el
+                        ambiente QA.
+                    </li>
+
+                    <li>
+                        Analizar los resultados y verificar el
+                        comportamiento de los servicios.
+                    </li>
+                </ol>
+
+            </div>
+
+
+            <!-- RESOLUCION DE DUDAS -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    2. Resolución de inquietudes
+                </h4>
+
+                <p>
+                    Durante la sesión se revisarán las dudas
+                    identificadas por el cliente y las dificultades
+                    presentadas durante los ejercicios.
+                </p>
+
+                <ol>
+                    <li>
+                        Resolver inquietudes sobre autenticación,
+                        permisos y conectividad.
+                    </li>
+
+                    <li>
+                        Analizar errores presentados durante
+                        el consumo de los servicios.
+                    </li>
+
+                    <li>
+                        Aclarar el funcionamiento de consultas,
+                        APIs, parámetros y respuestas.
+                    </li>
+
+                    <li>
+                        Revisar escenarios específicos de
+                        integración del cliente.
+                    </li>
+
+                    <li>
+                        Orientar sobre buenas prácticas para
+                        el consumo de los servicios.
+                    </li>
+                </ol>
+
+            </div>
+
+
+            <!-- VALIDACION -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    3. Validación de conocimientos
+                </h4>
+
+                <div class="paso4-checklist">
+
+                    <p>
+                        Al finalizar los ejercicios se validará
+                        que el cliente:
+                    </p>
+
+                    <ul>
+                        <li>
+                            Puede ingresar y navegar correctamente
+                            en Siesa Hub.
+                        </li>
+
+                        <li>
+                            Identifica cómo consultar los servicios
+                            disponibles.
+                        </li>
+
+                        <li>
+                            Comprende los parámetros necesarios
+                            para consumir una API.
+                        </li>
+
+                        <li>
+                            Puede interpretar las respuestas
+                            obtenidas en las consultas.
+                        </li>
+
+                        <li>
+                            Identifica cómo realizar pruebas
+                            básicas en el ambiente QA.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- REGISTRO DE PENDIENTES -->
+
+            <div class="paso4-bloque">
+
+                <h4 class="paso4-subtitulo">
+                    4. Registro de resultados y pendientes
+                </h4>
+
+                <p>
+                    Como resultado de la sesión, se identificarán
+                    los temas resueltos y las actividades que
+                    requieran seguimiento.
+                </p>
+
+                <ol>
+                    <li>
+                        Documentar las inquietudes resueltas.
+                    </li>
+
+                    <li>
+                        Registrar dificultades que requieran
+                        análisis adicional.
+                    </li>
+
+                    <li>
+                        Definir actividades pendientes,
+                        responsables y compromisos.
+                    </li>
+
+                </ol>
+
+            </div>
+
+
+            <!-- NOTA IMPORTANTE -->
+
+            <div class="paso4-nota">
+
+                <strong>Importante:</strong>
+
+                <p>
+                    Para aprovechar la sesión, el cliente debe
+                    contar previamente con los accesos habilitados
+                    y haber revisado la documentación entregada
+                    en el Paso 4.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- RESULTADO ESPERADO -->
+
+        <div class="result">
+
+            <strong>Resultado esperado:</strong>
+
+            <p>
+                El cliente ha desarrollado ejercicios prácticos
+                en Siesa Hub, comprende el funcionamiento básico
+                de los servicios, ha resuelto sus principales
+                inquietudes y cuenta con claridad sobre las
+                actividades necesarias para continuar con su
+                proceso de integración. Se dispone de un registro
+                de los resultados y pendientes identificados.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FIN PASO 5 -->
+
+
+<!-- PASO 6 -->
+
+<div class="step-card">
+
+ <div class="step-image">
+<div class="step-image-box">
+  <div class="columna-izquierda">
+  <img src="Imagenes/contrato.png" alt="Credencial ERP" class="imagen-expandible">
+</div>
+</div>
+  <p>Cierre</p>
+</div>
+
+<div class="step-content">
+
+<div class="step-number">PASO 6 →</div>
+
+<h3 class="step-title">Formalización y Cierre de la Entrega</h3>
+
+<div class="responsable">
+<strong>Responsable:</strong> Siesa
+</div>
+
+<div class="activity">
+
+<strong>Actividad:</strong>
+
+    Una vez finalizada la sesión de resolución de dudas y verificado el acceso a los ambientes, el equipo de Siesa ejecuta el cierre formal del proyecto de implementación:
+<ul>
+<li>Envío del acta o correo formal de cierre que certifica la entrega de los ambientes (QA y CORE), las credenciales administrativas y la transferencia de conocimiento realizada.</li>
+<li>Entrega de los canales y protocolos de atención para escalar futuros requerimientos o incidencias al área de Soporte Siesa.</li>
+<li>Registro administrativo de finalización de actividades de implementación en el sistema interno de Siesa.</li>
+
+</ul>
+
+</div>
+
+<div class="result">
+
+<strong>Resultado esperado:</strong>
+
+Se formaliza el cierre exitoso de la entrega y capacitación de Siesa Hub, dejando trazabilidad completa del proyecto y habilitando al cliente para operar de manera autónoma con respaldo del canal de soporte oficial.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container section">
+
+<div class="final-banner">
+
+<div>
+
+<h2>🚀 Listo para Operar Siesa Hub</h2>
+
+<p>
+Al finalizar estas actividades, contará con los conocimientos y accesos necesarios para operar Siesa Hub de manera eficiente. Recuerde consultar la documentación disponible y apoyarse en los canales de soporte definidos durante el proceso de implementación para resolver cualquier inquietud o requerimiento futuro.
+</p>
+
+</div>
+
+<div class="resources">
+
+<a href="https://www.siesa.com/siesa-hub" class="resource" target="_blank"
+   rel="noopener noreferrer">
+<div class="resource-icon">🌐</div>
+Siesa Hub
+</a>
+
+<a href="#paso-4" class="resource" target="_blank"
+   rel="noopener noreferrer">
+<div class="resource-icon">🎥</div>
+Video Capacitación
+</a>
+
+<a href="documentos/tickets.pdf" class="resource" target="_blank"
+   rel="noopener noreferrer">
+<div class="resource-icon">⚙️</div>
+Politica de Soporte
+</a>
+
+<a href="#paso-4" class="resource" target="_blank"
+   rel="noopener noreferrer">
+<div class="resource-icon">📘</div>
+Guía Conectividad
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container section">
+
+<div class="help">
+
+<div>
+
+<h2>¿Necesita ayuda?</h2>
+
+<p>
+Si durante la configuración o el uso de Siesa Hub presenta dudas o inconvenientes, puede contactar al equipo de soporte a través de los canales definidos durante el proceso de implementación.
+</p>
+
+<br>
+
+<h3>Canales de atención</h3>
+
+<ul>
+<li>Mesa de Servicio Siesa.</li>
+<li>Equipo de Implementación Siesa Hub.</li>
+<li>Correo de soporte asignado durante la puesta en marcha.</li>
+</ul>
+
+</div>
+
+<div class="help-image">
+    <img src="Imagenes/Ayuda.jfif" alt="Correo de inicio">
+</div>
+
+</div>
+
+</section>
+
+
+<section id="preguntas-frecuentes" class="container section">
+
+    <h2 class="section-title">Preguntas Frecuentes</h2>
+
+    <div class="intro faq-intro">
+        <p>
+            Encuentra respuestas a las preguntas más comunes sobre
+            el acceso, configuración y consumo de servicios de Siesa Hub.
+        </p>
+    </div>
+
+    <div class="faq-category">
+        <h3>1. Acceso y administración de usuarios</h3>
+
+        <details class="faq-item">
+            <summary>¿Quién puede crear usuarios en Siesa Hub?</summary>
+            <p>El administrador del cliente puede crear usuarios adicionales desde la plataforma.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Se pueden asignar permisos diferentes a cada usuario?</summary>
+            <p>Sí. El administrador puede asignar permisos específicos según el rol de cada usuario.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Es posible crear roles personalizados?</summary>
+            <p>Sí. El administrador puede crear y configurar roles de acuerdo con los permisos habilitados en Siesa Hub.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Cómo recibe un usuario sus credenciales de acceso?</summary>
+            <p>El usuario recibe la información de acceso mediante correo electrónico. En su primer ingreso debe cambiar la contraseña.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Cómo recupero mi contraseña?</summary>
+            <p>Desde la página de acceso de Siesa Hub, selecciona la opción «¿Olvidaste tu contraseña?». El sistema enviará un correo con un enlace para restablecerla.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Puedo cambiar mi contraseña?</summary>
+            <p>Sí. Puedes cambiarla en cualquier momento desde la configuración de tu perfil.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué sucede cuando se desactiva un usuario?</summary>
+            <p>El usuario pierde inmediatamente el acceso a Siesa Hub. El administrador puede reactivarlo desde la administración de usuarios.</p>
+        </details>
+    </div>
+
+    <div class="faq-category">
+        <h3>2. Ambientes y credenciales</h3>
+
+        <details class="faq-item">
+            <summary>¿Qué ambientes se entregan al cliente?</summary>
+            <p>Se entregan simultáneamente los ambientes QA (pruebas) y CORE (operación real).</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Las API son diferentes para QA y CORE?</summary>
+            <p>No. Las API son estándar. Siesa realiza la parametrización correspondiente y asigna las credenciales específicas para cada ambiente.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué diferencia existe entre QA y CORE?</summary>
+            <p>QA se utiliza para realizar pruebas con información de prueba. CORE corresponde al ambiente de operación real y utiliza la información real del ERP del cliente.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué credenciales se utilizan para consumir las API?</summary>
+            <p>Las aplicaciones deben autenticarse utilizando las llaves secretas <strong>conniKey</strong> y <strong>conniToken</strong>, enviadas en los encabezados (headers) de las solicitudes HTTP.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Quién entrega las credenciales?</summary>
+            <p>El equipo de Siesa genera y entrega las credenciales correspondientes a cada ambiente. QA y CORE tienen credenciales independientes.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué debo revisar si recibo un error de autenticación?</summary>
+            <p>Verifica que las credenciales utilizadas correspondan al ambiente al que estás intentando conectarte. No debes utilizar las llaves de QA para consumir servicios de CORE, ni viceversa.</p>
+        </details>
+    </div>
+
+    <div class="faq-category">
+        <h3>3. Integración y consumo de API</h3>
+
+        <details class="faq-item">
+            <summary>¿Dónde consulto las URL de los servicios?</summary>
+            <p>Las URL y la documentación de los servicios disponibles se consultan directamente en el documentador de Siesa Hub.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Puedo ejecutar las API desde el documentador?</summary>
+            <p>El documentador está destinado a consultar la documentación. Para ejecutar y probar los servicios puedes utilizar herramientas externas como Postman.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Siesa proporciona una colección de Postman?</summary>
+            <p>Sí. Siesa proporciona una colección de Postman para realizar pruebas con los servicios disponibles en QA.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Cómo consumo los servicios en CORE?</summary>
+            <p>Puedes adaptar la colección de Postman de QA reemplazando las URL y credenciales por las correspondientes a CORE. También puedes consumir directamente los servicios desde tu aplicación utilizando la configuración de ese ambiente.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué métodos HTTP utilizan las API?</summary>
+            <p>Los servicios utilizan los métodos HTTP GET y POST.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Cuál es el formato de intercambio de información?</summary>
+            <p>Las solicitudes y respuestas utilizan formato JSON.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué debo hacer si una solicitud presenta timeout?</summary>
+            <p>Debes realizar nuevamente la solicitud.</p>
+        </details>
+    </div>
+
+    <div class="faq-category">
+        <h3>4. Pruebas y servicios disponibles</h3>
+
+        <details class="faq-item">
+            <summary>¿En qué ambiente debo realizar las pruebas iniciales?</summary>
+            <p>Las pruebas iniciales de integración deben realizarse exclusivamente en QA.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Quién realiza las pruebas de integración?</summary>
+            <p>El cliente realiza y valida los ejercicios de integración en QA, con acompañamiento del equipo de Siesa.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué hago si un servicio no aparece en el documentador?</summary>
+            <p>Debes comunicarte con el equipo de Siesa para solicitar la evaluación de disponibilidad del servicio.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Cómo solicito un nuevo servicio?</summary>
+            <p>Debes proporcionar una descripción del requerimiento y detallar la información que necesitas consultar o enviar. La solicitud debe estar relacionada con el CMX asignado a tu cliente.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿A quién envío la solicitud de un nuevo servicio?</summary>
+            <p>La solicitud debe enviarse por correo electrónico al consultor asignado.</p>
+        </details>
+    </div>
+
+    <div class="faq-category">
+        <h3>5. Errores y soporte</h3>
+
+        <details class="faq-item">
+            <summary>¿Qué debo validar cuando un servicio devuelve un error?</summary>
+            <p>Verifica los parámetros enviados, la información de la solicitud, las credenciales y el ambiente utilizado. Si el problema persiste, documenta el error y escálalo al consultor asignado.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Qué información debo adjuntar al reportar un error?</summary>
+            <p>Incluye la URL del servicio, los parámetros enviados, la respuesta obtenida y una captura de pantalla como evidencia.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>¿Dónde puedo escalar un inconveniente?</summary>
+            <p>Debes registrar un ticket de servicio a través del portal de soporte de Siesa.</p>
+            <p>
+                <a href="https://www.siesacustomersupport.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Ir al portal de soporte Siesa
+                </a>
+            </p>
+        </details>
+    </div>
+</section>
+
+<footer class="footer">
+
+Portal Entrenamiento Siesa Hub<br>
+© Siesa
+
+</footer>
+
+  <script>
+  const modal = document.getElementById("modal-visor");
+  const imgAmpliada = document.getElementById("imagen-ampliada");
+
+  // Detecta el clic en cualquier imagen con la clase 'imagen-expandible'
+  document.querySelectorAll(".imagen-expandible").forEach(img => {
+    img.addEventListener("click", function() {
+      modal.style.display = "flex";
+      imgAmpliada.src = this.src;
+    });
+  });
+
+  // Cierra el modal al hacer clic en cualquier parte o presionar ESC
+  function cerrarModal() {
+    modal.style.display = "none";
+  }
+
+  document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") cerrarModal();
+  });
+</script>
+
+
+</body>
+</html>
