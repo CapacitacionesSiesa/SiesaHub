@@ -863,6 +863,37 @@ body{
 }
 
   
+
+/* Ocultar preguntas extra hasta que se pulse "Ver más" */
+#preguntas-frecuentes:not(.faq-expandido) .faq-item.faq-oculta {
+    display: none;
+}
+
+.faq-toggle-wrap {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.faq-toggle {
+    background: var(--siesa-blue);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.faq-toggle:hover {
+    background: var(--siesa-blue-dark);
+    transform: translateY(-2px);
+}
+
+
+  
+  
 </style>
 </head>
 <body>
