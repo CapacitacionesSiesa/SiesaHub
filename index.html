@@ -910,6 +910,37 @@ body{
     background: var(--siesa-blue-dark);
     transform: translateY(-2px);
 }
+
+  .final-banner {
+    grid-template-columns: 1.3fr 1.7fr;
+}
+
+.banner-intro {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.banner-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.banner-lista li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.banner-lista li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+    color: #9be28f;
+}
   
   
 </style>
@@ -1871,9 +1902,15 @@ Se formaliza el cierre exitoso de la entrega y capacitación de Siesa Hub, dejan
 
 <h2>🚀 Listo para Operar Siesa Hub</h2>
 
-<p>
-Al finalizar estas actividades, contará con los conocimientos y accesos necesarios para operar Siesa Hub de manera eficiente. Recuerde consultar la documentación disponible y apoyarse en los canales de soporte definidos durante el proceso de implementación para resolver cualquier inquietud o requerimiento futuro.
+<p class="banner-intro">
+Al finalizar estas actividades, contará con los conocimientos y accesos necesarios para operar Siesa Hub de manera eficiente.
 </p>
+
+<ul class="banner-lista">
+    <li>Consulte la documentación disponible.</li>
+    <li>Apóyese en los canales de soporte definidos durante la implementación.</li>
+    <li>Escale cualquier inquietud o requerimiento futuro.</li>
+</ul>
 
 </div>
 
