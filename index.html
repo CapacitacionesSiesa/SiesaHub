@@ -2225,13 +2225,10 @@ faqBoton.addEventListener("click", function () {
   faqBoton.textContent = expandido ? "Ver menos preguntas" : "Ver más preguntas";
   faqBoton.setAttribute("aria-expanded", expandido);
 
-  if (!expandido) {
-    faqSeccion.scrollIntoView({ behavior: "smooth" });
-  }
+  // Siempre lleva al inicio de la sección de preguntas frecuentes
+  faqSeccion.scrollIntoView({ behavior: "smooth", block: "start" });
 });
-    
-    
-    
+     
 
     
 </script>
