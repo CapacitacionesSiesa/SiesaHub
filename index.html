@@ -999,7 +999,21 @@ body{
 }
 
   
-  
+  /*BOTON PREGUNTAS*/
+  .faq-toggle {
+    animation: pulso-faq 2s infinite;
+}
+
+.faq-toggle:hover {
+    animation: none;
+    box-shadow: 0 8px 20px rgba(0, 83, 155, .45);
+}
+
+@keyframes pulso-faq {
+    0%   { box-shadow: 0 0 0 0 rgba(0, 83, 155, .55); }
+    70%  { box-shadow: 0 0 0 12px rgba(0, 83, 155, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 83, 155, 0); }
+}
   
 </style>
 </head>
