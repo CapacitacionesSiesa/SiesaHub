@@ -1178,6 +1178,35 @@ textarea,
   .hero p {
     text-align: justify;
 }
+
+
+/* ===== Paso 4: tarjetas en 2 columnas ===== */
+.paso4-recursos {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+}
+
+.paso4-columna {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.paso4-columna .paso4-recurso {
+    flex: 1;
+}
+
+/* Celular: 1 columna */
+@media (max-width: 600px) {
+    .paso4-recursos {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+
+
+  
   
   
 </style>
