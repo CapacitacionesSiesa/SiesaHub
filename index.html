@@ -1051,6 +1051,101 @@ textarea,
 }
 
 
+
+/* ===== Texto alineado y organizado ===== */
+
+/* Párrafos y listas: alineados a la izquierda, con buen ancho de lectura */
+.intro p,
+.intro li,
+.activity,
+.activity p,
+.activity li,
+.result,
+.result p,
+.paso4-intro p,
+.paso4-bloque p,
+.paso4-bloque li,
+.help p,
+.help li,
+.faq-item p {
+    text-align: left;
+    line-height: 1.7;
+}
+
+/* Espaciado uniforme entre párrafos */
+.activity p,
+.result p,
+.paso4-bloque p,
+.intro p {
+    margin-bottom: 12px;
+}
+
+/* Listas con sangría y separación consistentes */
+.activity ul,
+.activity ol,
+.paso4-bloque ol,
+.intro ul,
+.help ul {
+    margin: 10px 0 15px 25px;
+    padding-left: 10px;
+}
+
+.activity li,
+.paso4-bloque li,
+.intro li,
+.help li {
+    margin-bottom: 8px;
+}
+
+/* Títulos: misma alineación y separación */
+.intro h2,
+.intro h3,
+.step-title,
+.paso4-subtitulo,
+.faq-category h3,
+.help h2,
+.help h3 {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+/* Títulos de sección centrados */
+.section-title {
+    text-align: center;
+}
+
+/* Contenido de cada paso con espacio interno parejo */
+.step-content {
+    padding: 35px 40px;
+}
+
+/* Etiquetas "Responsable" y "Resultado" alineadas */
+.responsable,
+.activity,
+.result {
+    text-align: left;
+}
+
+/* Resultado esperado: el párrafo interno sin margen sobrante */
+.result p {
+    margin-bottom: 0;
+}
+
+/* Botón de descarga alineado dentro de la lista */
+.activity li .boton-descarga {
+    margin: 6px 0;
+}
+
+/* En celulares: menos espacio lateral */
+@media (max-width: 600px) {
+    .step-content {
+        padding: 25px 20px;
+    }
+    .intro,
+    .help {
+        padding: 25px 20px;
+    }
+}
   
   
 </style>
