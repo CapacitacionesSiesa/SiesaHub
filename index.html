@@ -1238,11 +1238,54 @@ textarea,
     border-radius: 15px;
     display: block;
 }
-  
-</style>
 
 
-  
+/* REDES SOCIALES DEL FOOTER */
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-redes a {
+    width: 46px;
+    height: 46px;
+    background: #ffffff;
+    color: #0072BC;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.footer-redes a:hover {
+    transform: translateY(-5px);
+    background: #e3f2fd;
+    box-shadow: 0 4px 12px rgba(0,0,0,.2);
+}
+
+.footer-redes i {
+    line-height: 1;
+}
+
+@media(max-width:600px) {
+    .footer-redes {
+        gap: 12px;
+    }
+
+    .footer-redes a {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+}
+
   
   
 </style>
