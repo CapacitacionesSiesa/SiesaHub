@@ -1341,7 +1341,500 @@ textarea,
 }
 
 
+
   
+  
+/* ==========================================
+   DISEÑO RESPONSIVE PARA CELULARES Y TABLETS
+========================================== */
+
+/* TABLETS */
+@media (max-width: 992px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .step-card {
+        grid-template-columns: 1fr;
+    }
+
+    .step-image {
+        min-height: 220px;
+        padding: 20px;
+    }
+
+    .step-image-box {
+        width: 180px;
+        height: 180px;
+    }
+
+    .imagen-expandible {
+        width: 160px;
+        height: 160px;
+    }
+
+    .step-content {
+        padding: 28px;
+    }
+
+    .final-banner {
+        grid-template-columns: 1fr;
+        padding: 35px;
+        gap: 25px;
+    }
+
+    .help {
+        grid-template-columns: 1fr;
+        padding: 35px;
+    }
+
+    .help-image {
+        height: 300px;
+    }
+
+    .paso4-recursos {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* CELULARES */
+@media (max-width: 600px) {
+
+    /* Evitar desplazamiento horizontal */
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    /* ENCABEZADO */
+    .hero {
+        padding: 85px 0 35px;
+        min-height: auto;
+    }
+
+    .hero .container {
+        width: 92%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-brand {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .hero-brand img {
+        max-width: 105px;
+        max-height: 42px;
+    }
+
+    .hero-brand span {
+        font-size: 30px !important;
+        letter-spacing: 3px !important;
+    }
+
+    .hero-label {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: center;
+        padding: 0 5px;
+    }
+
+    .hero-button {
+        padding: 11px 17px;
+        font-size: 14px;
+        margin-top: 18px;
+    }
+
+    .hero-decoration {
+        opacity: .2;
+        right: -300px;
+    }
+
+    /* MENÚ SUPERIOR */
+    .menu-superior {
+        top: 12px;
+        left: 12px;
+    }
+
+    .menu-superior summary {
+        width: 43px;
+        height: 43px;
+        font-size: 20px;
+        border-radius: 9px;
+    }
+
+    .menu-opciones {
+        top: 50px;
+        width: 210px;
+    }
+
+    /* INTRODUCCIÓN */
+    .intro {
+        padding: 23px 18px;
+        margin-top: 0;
+        border-radius: 14px;
+    }
+
+    .intro h2 {
+        font-size: 23px;
+    }
+
+    .intro h3 {
+        font-size: 19px;
+    }
+
+    .intro p,
+    .intro li {
+        font-size: 14px;
+    }
+
+    /* SECCIONES */
+    .section {
+        padding: 30px 0;
+    }
+
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    /* TARJETAS DE LOS PASOS */
+    .timeline {
+        gap: 22px;
+    }
+
+    .step-card {
+        display: grid;
+        grid-template-columns: 1fr;
+        border-radius: 13px;
+    }
+
+    .step-image {
+        min-height: 190px;
+        padding: 15px;
+    }
+
+    .step-image-box {
+        width: 150px;
+        height: 150px;
+    }
+
+    .imagen-expandible {
+        width: 130px;
+        height: 130px;
+        margin-bottom: 5px;
+    }
+
+    .step-image p {
+        font-size: 13px;
+        margin-top: 10px;
+    }
+
+    .step-content {
+        padding: 22px 17px;
+    }
+
+    .step-number {
+        font-size: 13px;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+    }
+
+    .step-title {
+        font-size: 21px;
+        line-height: 1.3;
+        margin-bottom: 18px;
+    }
+
+    .responsable,
+    .activity,
+    .result {
+        padding: 15px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .activity ul,
+    .activity ol,
+    .paso4-bloque ol {
+        padding-left: 20px;
+        margin-left: 5px;
+    }
+
+    .activity li,
+    .paso4-bloque li {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    /* PASO 4 */
+    .paso4-intro {
+        padding: 17px;
+    }
+
+    .paso4-intro h4 {
+        font-size: 18px;
+    }
+
+    .paso4-intro p,
+    .paso4-bloque p {
+        font-size: 14px;
+    }
+
+    .paso4-subtitulo {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .paso4-accesos,
+    .paso4-recursos {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .paso4-acceso,
+    .paso4-recurso {
+        padding: 16px;
+    }
+
+    .paso4-recurso h4 {
+        font-size: 16px;
+    }
+
+    .paso4-recurso p {
+        font-size: 13px;
+    }
+
+    .paso4-boton {
+        width: 100%;
+        min-height: 44px;
+        padding: 12px 10px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .paso4-botones {
+        gap: 9px;
+    }
+
+    .paso4-checklist {
+        padding: 16px;
+    }
+
+    .paso4-checklist li {
+        font-size: 13px;
+    }
+
+    .paso4-nota {
+        padding: 13px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .paso4-nota a {
+        overflow-wrap: anywhere;
+    }
+
+    /* BOTÓN DESCARGA */
+    .boton-descarga {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding: 13px;
+        font-size: 13px;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    /* BANNER FINAL */
+    .final-banner {
+        grid-template-columns: 1fr;
+        padding: 25px 18px;
+        gap: 22px;
+        border-radius: 14px;
+    }
+
+    .final-banner h2 {
+        font-size: 23px;
+        line-height: 1.3;
+    }
+
+    .banner-intro,
+    .banner-lista li {
+        font-size: 13px;
+    }
+
+    .resources {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .resource {
+        padding: 15px 8px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .resource-icon {
+        font-size: 25px;
+    }
+
+    /* SOPORTE */
+    .help {
+        grid-template-columns: 1fr;
+        padding: 22px 17px;
+        gap: 20px;
+        border-radius: 14px;
+    }
+
+    .help h2 {
+        font-size: 26px;
+    }
+
+    .help h3 {
+        font-size: 19px;
+    }
+
+    .help p,
+    .help li {
+        font-size: 14px;
+    }
+
+    .help-image {
+        width: 100%;
+        height: 230px;
+    }
+
+    .help-policy {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding: 13px 10px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    /* PREGUNTAS FRECUENTES */
+    #preguntas-frecuentes {
+        padding: 30px 0;
+    }
+
+    #preguntas-frecuentes .section-title {
+        font-size: 23px;
+    }
+
+    .faq-category h3 {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .faq-item {
+        padding: 13px;
+        margin-bottom: 9px;
+    }
+
+    .faq-item summary {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .faq-item p {
+        font-size: 13px;
+    }
+
+    .faq-toggle {
+        width: 100%;
+        padding: 13px 10px;
+        font-size: 14px;
+    }
+
+    /* PIE DE PÁGINA */
+    .footer {
+        margin-top: 30px;
+        padding: 25px 15px;
+        font-size: 13px;
+    }
+
+    .footer-redes {
+        gap: 10px;
+    }
+
+    .footer-redes a {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    /* IMAGEN AMPLIADA */
+    .modal-visor {
+        padding: 12px;
+    }
+
+    .modal-contenido {
+        max-width: 96%;
+        max-height: 80vh;
+        object-fit: contain;
+    }
+
+    .cerrar-modal {
+        top: 10px;
+        right: 18px;
+        font-size: 35px;
+    }
+}
+
+
+/* CELULARES PEQUEÑOS */
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero-brand img {
+        max-width: 90px;
+    }
+
+    .hero-brand span {
+        font-size: 26px !important;
+    }
+
+    .step-title {
+        font-size: 19px;
+    }
+
+    .resources {
+        grid-template-columns: 1fr;
+    }
+
+    .final-banner h2 {
+        font-size: 21px;
+    }
+
+}
+
   
   
 </style>
