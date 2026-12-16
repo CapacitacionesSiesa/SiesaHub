@@ -1832,6 +1832,33 @@ textarea,
 }
 
   
+
+/* Ícono y título en la misma línea paso 4 */
+.paso4-recursos .paso4-recurso {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    align-content: start;
+    align-items: center;
+}
+
+.paso4-recursos .paso4-recurso-icono {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.paso4-recursos .paso4-recurso h4 {
+    margin-bottom: 10px;
+}
+
+/* La descripción y los botones ocupan todo el ancho */
+.paso4-recursos .paso4-recurso p,
+.paso4-recursos .paso4-botones {
+    grid-column: 1 / -1;
+}
+  
+
+  
   
 </style>
 </head>
