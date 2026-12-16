@@ -1910,7 +1910,51 @@ textarea,
         zoom: 0.9;
     }
 }
+
+
   
+  /* ===== Movimiento en el banner azul ===== */
+.hero {
+    background: linear-gradient(120deg, #0056D6, #007BFF, #29B6E6, #007BFF, #0056D6);
+    background-size: 300% 100%;
+    animation: banner-fondo 10s ease-in-out infinite;
+}
+
+@keyframes banner-fondo {
+    0%, 100% { background-position: 0% 50%; }
+    50%      { background-position: 100% 50%; }
+}
+
+.hero-circle {
+    animation: banner-latido 5s ease-in-out infinite;
+}
+
+.hero-circle-two {
+    animation-delay: 1.5s;
+}
+
+@keyframes banner-latido {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50%      { transform: scale(1.12); opacity: .5; }
+}
+
+.hero-orbit {
+    animation: banner-giro 14s linear infinite;
+}
+
+@keyframes banner-giro {
+    from { transform: rotate(45deg); }
+    to   { transform: rotate(405deg); }
+}
+
+/* Respeta a quienes desactivan las animaciones en su equipo */
+@media (prefers-reduced-motion: reduce) {
+    .hero,
+    .hero-circle,
+    .hero-orbit {
+        animation: none;
+    }
+}
   
   
 </style>
