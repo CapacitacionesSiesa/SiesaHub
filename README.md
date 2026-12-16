@@ -6,7 +6,7 @@ El objetivo es proporcionar una guía organizada e intuitiva que permita a los c
 
 ## 🌐 Sitio web
 
-[Visitar Siesa Hub – Portal de Entrenamiento](https://capacitacionessiesa.github.io/SiesaHub/)
+[Visitar Siesa Hub – Portal de Entrenamiento]  (https://capacitacionessiesa.github.io/SiesaHub/)
 
 ## 🎯 Objetivos
 
@@ -73,10 +73,10 @@ SiesaHubEntrenamiento/
 El sitio se encuentra publicado mediante **GitHub Pages**.
 
 Repositorio:  
-https://github.com/ISSergioCarvajal/SiesaHubEntrenamiento
+https://capacitacionessiesa.github.io/SiesaHub/
 
 Sitio publicado:  
-https://issergiocarvajal.github.io/SiesaHubEntrenamiento/
+https://capacitacionessiesa.github.io/SiesaHub/
 
 Para actualizar el portal:
 
