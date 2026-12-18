@@ -1956,6 +1956,24 @@ textarea,
     }
 }
   
+
+/* Botones en la misma fila (Componente Local) */
+.paso4-recursos .paso4-botones.paso4-botones-fila {
+    flex-direction: row;
+    gap: 10px;
+}
+
+.paso4-botones-fila .paso4-boton {
+    flex: 1;
+    padding: 11px 8px;
+    font-size: .9rem;
+}
+
+
+
+
+
+
   
 </style>
 </head>
@@ -2403,16 +2421,16 @@ La plataforma queda configurada, conectada al ERP y lista para que el cliente in
 
 
 
-<!-- COMPONENTE LOCAL -->
+                      <!-- COMPONENTE LOCAL -->
 <div class="paso4-recurso">
     <div class="paso4-recurso-icono">🖥️</div>
-    <h4>Componente Local (cliente OnPremise)</h4>
+      <h4>Componente Local (cliente OnPremise)</h4>
     <p>
         Conozca la instalación, configuración y
         funcionamiento del componente siesa hub en servidor local.
     </p>
-    <div class="paso4-botones">
-        <a href="https://youtu.be/RJn1aIIBwqU" class="paso4-boton" target="_blank" rel="noopener noreferrer">
+    <div class="paso4-botones paso4-botones-fila">
+       <a href="https://youtu.be/RJn1aIIBwqU" class="paso4-boton" target="_blank" rel="noopener noreferrer">
             ▶ Consumo de servicios Componente local Consulta
         </a>
         <a href="https://youtu.be/3q4-TI3HE7E" class="paso4-boton" target="_blank" rel="noopener noreferrer">
