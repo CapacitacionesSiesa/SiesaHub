@@ -3269,6 +3269,14 @@ faqBoton.addEventListener("click", function () {
 <script>
   const btnSubir = document.getElementById('btnSubir');
 
+  if (document.title.includes('Portal Entrenamiento Siesa Hub')) {
+  btnSubir.style.background = '#ffffff';
+  btnSubir.style.color = '#1d4ed8';                 // color de la flecha
+  btnSubir.style.border = '1px solid #1d4ed8';      // para que no se pierda en fondos claros
+  btnSubir.style.boxShadow = '0 2px 8px rgba(0,0,0,.3)';
+}
+  
+
   window.addEventListener('scroll', () => {
     btnSubir.hidden = window.scrollY <= 300;
   });
